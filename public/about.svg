@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+  <title id="title">Developer workspace illustration</title>
+  <desc id="desc">Dark premium workspace with laptop, dashboard, and learning timeline.</desc>
+  <defs>
+    <linearGradient id="a" x1="93" x2="910" y1="33" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/><stop offset=".45" stop-color="#4F46E5"/><stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="900" rx="48" fill="#070B16"/>
+  <circle cx="197" cy="140" r="220" fill="#22D3EE" opacity=".14"/>
+  <circle cx="860" cy="100" r="260" fill="#A78BFA" opacity=".15"/>
+  <rect x="115" y="214" width="770" height="444" rx="42" fill="#0F172A" stroke="#fff" stroke-opacity=".12"/>
+  <rect x="165" y="264" width="442" height="286" rx="28" fill="#111827"/>
+  <path d="M205 331h190M205 382h284M205 433h228M205 484h320" stroke="#E5E7EB" stroke-opacity=".24" stroke-width="18" stroke-linecap="round"/>
+  <path d="M205 331h122M205 433h172" stroke="#67E8F9" stroke-width="18" stroke-linecap="round"/>
+  <rect x="644" y="264" width="191" height="286" rx="28" fill="url(#a)" opacity=".9"/>
+  <path d="M682 480c13-73 42-109 73-109 37 0 58 43 66 109H682Z" fill="#fff" opacity=".9"/>
+  <circle cx="754" cy="336" r="48" fill="#fff" opacity=".86"/>
+  <rect x="250" y="686" width="500" height="54" rx="27" fill="#fff" opacity=".12"/>
+  <path d="M306 714h112M463 714h241" stroke="#fff" stroke-opacity=".35" stroke-width="14" stroke-linecap="round"/>
+</svg>
